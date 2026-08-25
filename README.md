@@ -1,3 +1,17 @@
+> **HavocAI mirror of https://gitlab.com/voxl-public/voxl-sdk/core-libs/libmodal-pipe
+> (LGPL-3.0, redistribution permitted).**
+>
+> A faithful mirror taken from upstream, which is still reachable — unlike the other gitlab
+> build dependency, HavocAI/mirror-simple-websocket-server, whose upstream refuses git clones
+> outright. This one exists so that no third party's git host sits in the path of a havocos
+> build. Everything below this notice is upstream's README, and no source file has been
+> modified — the only Havoc commit is the one that added these lines.
+>
+> Consumed by `services/autonomy/src/havoc_sensor/voxl_snapshot_interface/CMakeLists.txt` in
+> HavocAI/havocos, headers-only via `FetchContent_Populate` (the `modal_pipe` library itself
+> needs VOXL platform deps). That declaration tracks `master` rather than a revision, so this
+> mirror does not make the build reproducible — it only stops it depending on gitlab.
+
 # libmodal-pipe
 
 This is a library to support named-pipe communication between a data publisher (server) and multiple consumers (clients).
